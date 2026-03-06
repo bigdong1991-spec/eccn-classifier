@@ -1,0 +1,233 @@
+[
+  {
+    "eccn": "3A001",
+    "description": "Electronic components and circuits",
+    "details": "Heterostructure semiconductor devices, MMICs, superconducting components, high-temperature superconducting devices",
+    "category": "Electronics",
+    "controls": "NS, AT"
+  },
+  {
+    "eccn": "3A002",
+    "description": "General purpose electronic equipment",
+    "details": "Recording equipment with bandwidth exceeding 4 MHz per channel, signal analyzers exceeding 31.8 GHz, frequency synthesizers",
+    "category": "Electronics",
+    "controls": "NS, AT"
+  },
+  {
+    "eccn": "3A003",
+    "description": "Wire or cable connectors and assemblies",
+    "details": "Connectors for underwater use, fiber optic connectors for single-mode operation",
+    "category": "Electronics",
+    "controls": "NS, AT"
+  },
+  {
+    "eccn": "3A991",
+    "description": "Electronic devices and components not controlled by 3A001",
+    "details": "General purpose integrated circuits, discrete components, displays",
+    "category": "Electronics",
+    "controls": "AT"
+  },
+  {
+    "eccn": "3A992",
+    "description": "General purpose electronic equipment not controlled by 3A002",
+    "details": "Signal generators, network analyzers with lower specifications",
+    "category": "Electronics",
+    "controls": "AT"
+  },
+  {
+    "eccn": "4A003",
+    "description": "Digital computers, electronic assemblies, and related equipment",
+    "details": "Computers with adjusted peak performance exceeding thresholds, systolic array computers",
+    "category": "Computers",
+    "controls": "NS, AT"
+  },
+  {
+    "eccn": "4A004",
+    "description": "Computers with enhanced performance features",
+    "details": "Specifically designed for aggregating computing performance",
+    "category": "Computers",
+    "controls": "NS, AT"
+  },
+  {
+    "eccn": "4A994",
+    "description": "Computers not controlled by 4A003 or 4A004",
+    "details": "General purpose computers and electronic assemblies below controlled thresholds",
+    "category": "Computers",
+    "controls": "AT"
+  },
+  {
+    "eccn": "4D001",
+    "description": "Software specially designed for development/production of equipment in 4A or 4B",
+    "details": "Development software for controlled computers",
+    "category": "Computers",
+    "controls": "NS, AT"
+  },
+  {
+    "eccn": "4D994",
+    "description": "Software not controlled by 4D001",
+    "details": "Mass market software, general operating systems",
+    "category": "Computers",
+    "controls": "AT"
+  },
+  {
+    "eccn": "5A001",
+    "description": "Telecommunications systems and equipment",
+    "details": "Underwater communications, radio equipment with spread spectrum, network communications exceeding thresholds",
+    "category": "Telecommunications",
+    "controls": "NS, AT"
+  },
+  {
+    "eccn": "5A002",
+    "description": "Information security systems and equipment",
+    "details": "Cryptographic systems, cryptanalytic equipment, network surveillance systems",
+    "category": "Telecommunications",
+    "controls": "NS, AT, EI"
+  },
+  {
+    "eccn": "5A991",
+    "description": "Telecommunication equipment not controlled by 5A001",
+    "details": "General radio equipment, switches, routers",
+    "category": "Telecommunications",
+    "controls": "AT"
+  },
+  {
+    "eccn": "5A992",
+    "description": "Equipment not controlled by 5A002",
+    "details": "Encryption items with limited cryptographic functionality",
+    "category": "Telecommunications",
+    "controls": "AT"
+  },
+  {
+    "eccn": "5D002",
+    "description": "Information security software",
+    "details": "Software for cryptographic functionality, cryptanalytic functions",
+    "category": "Telecommunications",
+    "controls": "NS, AT, EI"
+  },
+  {
+    "eccn": "1A002",
+    "description": "Composite structures or laminates",
+    "details": "Made from organic matrix, metallic matrix, or ceramic matrix composites",
+    "category": "Special Materials",
+    "controls": "NS, AT"
+  },
+  {
+    "eccn": "1A004",
+    "description": "Protective and detection equipment",
+    "details": "Chemical/biological detection, protective masks, decontamination equipment",
+    "category": "Special Materials",
+    "controls": "NS, CB, AT"
+  },
+  {
+    "eccn": "1C350",
+    "description": "Chemicals that may be used as precursors for toxic chemical agents",
+    "details": "Thiodiglycol, phosphorus trichloride, and other scheduled chemicals",
+    "category": "Special Materials",
+    "controls": "CB, AT"
+  },
+  {
+    "eccn": "1C351",
+    "description": "Human pathogens, zoonoses, and toxins",
+    "details": "Viruses, bacteria, and toxins controlled under biological weapons conventions",
+    "category": "Special Materials",
+    "controls": "CB, AT"
+  },
+  {
+    "eccn": "2A001",
+    "description": "Anti-friction bearings, bearing systems, and components",
+    "details": "Ball bearings, roller bearings with tolerances specified by ABEC or ISO standards",
+    "category": "Materials Processing",
+    "controls": "NS, AT"
+  },
+  {
+    "eccn": "2B001",
+    "description": "Machine tools for cutting metals, ceramics or composites",
+    "details": "CNC turning, milling, grinding machines with positioning accuracy thresholds",
+    "category": "Materials Processing",
+    "controls": "NS, AT"
+  },
+  {
+    "eccn": "2B350",
+    "description": "Chemical manufacturing facilities and equipment",
+    "details": "Reaction vessels, storage tanks, heat exchangers for chemical weapons precursors",
+    "category": "Materials Processing",
+    "controls": "CB, AT"
+  },
+  {
+    "eccn": "6A001",
+    "description": "Acoustics systems and equipment",
+    "details": "Marine acoustic systems, sonar, acoustic projectors",
+    "category": "Sensors and Lasers",
+    "controls": "NS, AT"
+  },
+  {
+    "eccn": "6A002",
+    "description": "Optical sensors and equipment",
+    "details": "Image intensifier tubes, focal plane arrays, infrared cameras",
+    "category": "Sensors and Lasers",
+    "controls": "NS, AT"
+  },
+  {
+    "eccn": "6A003",
+    "description": "Cameras and camera systems",
+    "details": "Instrumentation cameras, high-speed cameras exceeding thresholds",
+    "category": "Sensors and Lasers",
+    "controls": "NS, AT"
+  },
+  {
+    "eccn": "6A005",
+    "description": "Lasers and laser components",
+    "details": "Gas lasers, semiconductor lasers, solid state lasers exceeding power thresholds",
+    "category": "Sensors and Lasers",
+    "controls": "NS, AT"
+  },
+  {
+    "eccn": "6A006",
+    "description": "Magnetometers and magnetic gradiometers",
+    "details": "Using optically pumped or nuclear precession technology",
+    "category": "Sensors and Lasers",
+    "controls": "NS, AT"
+  },
+  {
+    "eccn": "7A003",
+    "description": "Inertial navigation systems and components",
+    "details": "INS, gyroscopes, accelerometers exceeding accuracy thresholds",
+    "category": "Navigation",
+    "controls": "NS, MT, AT"
+  },
+  {
+    "eccn": "7A103",
+    "description": "Instrumentation and navigation for rockets/missiles",
+    "details": "Integrated flight instrument systems, GPS receivers for rockets",
+    "category": "Navigation",
+    "controls": "MT, AT"
+  },
+  {
+    "eccn": "9A004",
+    "description": "Space launch vehicles and spacecraft",
+    "details": "Launch vehicles, spacecraft buses, spacecraft payloads",
+    "category": "Aerospace",
+    "controls": "NS, MT, AT"
+  },
+  {
+    "eccn": "9A012",
+    "description": "Unmanned aerial vehicles (UAVs)",
+    "details": "UAVs with range exceeding 300km or endurance exceeding 30 min at 46.3 km altitude",
+    "category": "Aerospace",
+    "controls": "NS, MT, AT"
+  },
+  {
+    "eccn": "9A515",
+    "description": "Spacecraft and related commodities",
+    "details": "Spacecraft, satellite buses, space-qualified components (600 series)",
+    "category": "Aerospace",
+    "controls": "NS, RS, AT"
+  },
+  {
+    "eccn": "EAR99",
+    "description": "Items subject to EAR but not listed on CCL",
+    "details": "Commercial items not specifically controlled. Most consumer goods, food, tools, general industrial equipment fall here. No license required for most destinations.",
+    "category": "General",
+    "controls": "None (basic EAR restrictions apply)"
+  }
+]
